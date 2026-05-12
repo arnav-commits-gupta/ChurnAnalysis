@@ -1,2 +1,103 @@
+# Dependencies
 node_modules/
+venv/
+env/
+__pycache__/
+*.egg-info/
+dist/
+build/
 
+# Build outputs
+dist/
+.dist/
+*.tsbuildinfo
+out/
+
+# Frontend
+.next/
+out/
+.vite/
+.turbo/
+turbo.log
+*.pem
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+churn.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime
+tmp/
+temp/
+.runtime/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Generated files
+routeTree.gen.ts
+src/routeTree.gen.ts
+
+# Models & Data
+models/*.pkl
+models/*.joblib
+data/*.xlsx
+analysis/dataset/*.xlsx
+
+# Misc
+.turbo/
+.nvmrc

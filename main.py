@@ -916,3 +916,8 @@ def startup():
         load_model()
     else:
         log.warning("No data and no saved model. Add Excel files to /data and restart.")
+
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run("main:app", host="0.0.0.0", port=5001, reload=True, log_level="info")
