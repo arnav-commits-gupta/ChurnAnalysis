@@ -1,0 +1,53 @@
+{
+  "model_name": "xgboost",
+  "model_version": "20240101_000000",
+  "metrics": {
+    "roc_auc": 0.9891,
+    "f1": 0.9137
+  },
+  "all_metrics": {
+    "xgboost": {
+      "roc_auc": 0.9891,
+      "f1": 0.9137
+    },
+    "random_forest": {
+      "roc_auc": 0.9851,
+      "f1": 0.9114
+    },
+    "logistic_regression": {
+      "roc_auc": 0.9858,
+      "f1": 0.884
+    }
+  },
+  "num_features": [
+    "Age",
+    "Number of Dependents",
+    "Tenure in Months",
+    "Number of Referrals",
+    "Avg Monthly Long Distance Charges",
+    "Avg Monthly GB Download",
+    "Monthly Charge",
+    "Total Charges",
+    "Total Refunds",
+    "Total Extra Data Charges",
+    "Total Long Distance Charges",
+    "Total Revenue",
+    "CLTV",
+    "Satisfaction Score",
+    "engagement_score",
+    "inactivity_score",
+    "loyalty_score",
+    "support_risk_score",
+    "charge_per_service",
+    "refund_rate"
+  ],
+  "cat_features": [
+    "Gender",
+    "Contract",
+    "Payment Method",
+    "Internet Type",
+    "Offer"
+  ],
+  "training_rows": 7043,
+  "churn_threshold": 0.55
+}

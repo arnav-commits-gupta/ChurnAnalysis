@@ -1,0 +1,31 @@
+{
+  "num": [
+    "Age",
+    "Number of Dependents",
+    "Tenure in Months",
+    "Number of Referrals",
+    "Avg Monthly Long Distance Charges",
+    "Avg Monthly GB Download",
+    "Monthly Charge",
+    "Total Charges",
+    "Total Refunds",
+    "Total Extra Data Charges",
+    "Total Long Distance Charges",
+    "Total Revenue",
+    "CLTV",
+    "Satisfaction Score",
+    "engagement_score",
+    "inactivity_score",
+    "loyalty_score",
+    "support_risk_score",
+    "charge_per_service",
+    "refund_rate"
+  ],
+  "cat": [
+    "Gender",
+    "Contract",
+    "Payment Method",
+    "Internet Type",
+    "Offer"
+  ]
+}
